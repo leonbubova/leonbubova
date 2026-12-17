@@ -7,7 +7,7 @@
 
 | | | |
 |---|---|---|
-| [**applied-ai-notes**](https://bubova.de/applied-ai-notes/) <sub>26d ago</sub> | [**leonbubova.github.io**](https://bubova.de/) <sub>3mo ago</sub> | [**kaputt**](https://bubova.de/kaputt/) <sub>3mo ago</sub> |
+| [**applied-ai-notes**](https://bubova.de/applied-ai-notes/) <sub>27d ago</sub> | [**leonbubova.github.io**](https://bubova.de/) <sub>3mo ago</sub> | [**kaputt**](https://bubova.de/kaputt/) <sub>3mo ago</sub> |
 | [**gen8**](https://bubova.de/gen8/) <sub>3mo ago</sub> | [**research-paper-reader**](https://bubova.de/research-paper-reader/) <sub>3mo ago</sub> | [**subrosa-landingpage**](https://subrosa-voice.de/) <sub>3mo ago</sub> |
 | [**soft-landing**](https://bubova.de/soft-landing/) <sub>3mo ago</sub> | [**shush-landingpage**](https://shush.love/) <sub>4mo ago</sub> | [**shush-landing-page-v1**](https://bubova.de/shush-landing-page-v1/) <sub>4mo ago</sub> |
 | [**vibe**](https://bubova.de/vibe/) <sub>4mo ago</sub> | [**vevi-design**](https://bubova.de/vevi-design/) <sub>9mo ago</sub> | [**third-spaces-2**](https://bubova.de/third-spaces-2/) <sub>10mo ago</sub> |
@@ -21,7 +21,7 @@
 | Repo | About | | Lang | Last push |
 |---|---|---|---|---|
 | [leonbubova](https://github.com/leonbubova/leonbubova) | Config files for my GitHub profile. |  | JavaScript | today |
-| [applied-ai-notes](https://github.com/leonbubova/applied-ai-notes) | Study notes with diagrams for the Applied AI lectures (perceptron, TensorFlow.js, MNIST) | [live](https://bubova.de/applied-ai-notes/) | HTML | 26d ago |
+| [applied-ai-notes](https://github.com/leonbubova/applied-ai-notes) | Study notes with diagrams for the Applied AI lectures (perceptron, TensorFlow.js, MNIST) | [live](https://bubova.de/applied-ai-notes/) | HTML | 27d ago |
 | [leonbubova.github.io](https://github.com/leonbubova/leonbubova.github.io) | My Personal Website | [live](https://bubova.de/) | HTML | 3mo ago |
 | [kaputt](https://github.com/leonbubova/kaputt) |  | [live](https://bubova.de/kaputt/) | HTML | 3mo ago |
 | [gen8](https://github.com/leonbubova/gen8) | Join page for the Code & Context Gen8 WhatsApp group | [live](https://bubova.de/gen8/) | HTML | 3mo ago |
@@ -61,7 +61,7 @@
 | [cypress-chrome-extension-minimal-reproduction](https://github.com/leonbubova/cypress-chrome-extension-minimal-reproduction) |  |  | JavaScript | 4y ago |
 | [third-ear](https://github.com/leonbubova/third-ear) | Website for "Third Ear" a site to lend yourself another ear. | [live](https://bubova.de/third-ear/) | HTML | 4y ago |
 | [easychords](https://github.com/leonbubova/easychords) | a webapp to simplify guitar chords, making them easy to play for a beginner | [live](https://bubova.de/easychords/) | HTML | 4y ago |
-| [extension-reload](https://github.com/leonbubova/extension-reload) | Reloads a chrome extension on page refresh for you. So you can focus on coding it! |  | JavaScript | 4y ago |
+| [extension-reload](https://github.com/leonbubova/extension-reload) | Reloads a chrome extension on page refresh for you. So you can focus on coding it! |  | JavaScript | 5y ago |
 | [mrktplc-frontend](https://github.com/leonbubova/mrktplc-frontend) | SPA for an online marketplace frontend with landingpage built with reactjs and tailwindcss |  | JavaScript | 5y ago |
 | [ebay-notifications-frontend](https://github.com/leonbubova/ebay-notifications-frontend) |  |  | JavaScript | 5y ago |
 | [paper-hands](https://github.com/leonbubova/paper-hands) | A Paper Trade Account to simulate stock and crypto trades built with symfony |  | PHP | 5y ago |
@@ -72,7 +72,7 @@
 <!-- REPOS:END -->
 
 <!-- STAMP:START -->
-<sub>auto-updated 2026-12-16 by [update-readme.yml](.github/workflows/update-readme.yml)</sub>
+<sub>auto-updated 2026-12-17 by [update-readme.yml](.github/workflows/update-readme.yml)</sub>
 <!-- STAMP:END -->
 
 <!--

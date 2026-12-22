@@ -20,7 +20,7 @@
 
 | Repo | About | | Lang | Last push |
 |---|---|---|---|---|
-| [leonbubova](https://github.com/leonbubova/leonbubova) | Config files for my GitHub profile. |  | JavaScript | yesterday |
+| [leonbubova](https://github.com/leonbubova/leonbubova) | Config files for my GitHub profile. |  | JavaScript | today |
 | [applied-ai-notes](https://github.com/leonbubova/applied-ai-notes) | Study notes with diagrams for the Applied AI lectures (perceptron, TensorFlow.js, MNIST) | [live](https://bubova.de/applied-ai-notes/) | HTML | 1mo ago |
 | [leonbubova.github.io](https://github.com/leonbubova/leonbubova.github.io) | My Personal Website | [live](https://bubova.de/) | HTML | 3mo ago |
 | [kaputt](https://github.com/leonbubova/kaputt) |  | [live](https://bubova.de/kaputt/) | HTML | 3mo ago |
@@ -30,7 +30,7 @@
 | [soft-landing](https://github.com/leonbubova/soft-landing) | Static one-page site (Vite, GitHub Pages) | [live](https://bubova.de/soft-landing/) | JavaScript | 3mo ago |
 | [shush-landingpage](https://github.com/leonbubova/shush-landingpage) |  | [live](https://shush.love/) | JavaScript | 4mo ago |
 | [shush-landing-page-v1](https://github.com/leonbubova/shush-landing-page-v1) |  | [live](https://bubova.de/shush-landing-page-v1/) | HTML | 4mo ago |
-| [shush-model-export](https://github.com/leonbubova/shush-model-export) |  |  | Python | 4mo ago |
+| [shush-model-export](https://github.com/leonbubova/shush-model-export) |  |  | Python | 5mo ago |
 | [vibe](https://github.com/leonbubova/vibe) | What would you build if no one was watching? | [live](https://bubova.de/vibe/) | HTML | 5mo ago |
 | [the-gradient](https://github.com/leonbubova/the-gradient) |  |  | HTML | 5mo ago |
 | [shush-app-releases](https://github.com/leonbubova/shush-app-releases) |  |  |  | 5mo ago |
@@ -72,7 +72,7 @@
 <!-- REPOS:END -->
 
 <!-- STAMP:START -->
-<sub>auto-updated 2026-12-21 by [update-readme.yml](.github/workflows/update-readme.yml)</sub>
+<sub>auto-updated 2026-12-22 by [update-readme.yml](.github/workflows/update-readme.yml)</sub>
 <!-- STAMP:END -->
 
 <!--
